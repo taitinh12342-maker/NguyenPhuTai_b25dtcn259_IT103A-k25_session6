@@ -1,0 +1,24 @@
+.body {
+    background-color: #fff7ed;
+    font-family: cursive;
+}
+.note{
+    text-align: center;
+}
+.header {
+    background-color: #fde68a;
+}
+.option {
+    background-color: #fed7aa;
+}
+.select:hover {
+    background-color: #78350f;
+    color: yellow;
+}
+.white{
+    background-color: white;
+}
+.footer {
+    background-color: #78350f;
+    color: white;
+    text-align: center;
